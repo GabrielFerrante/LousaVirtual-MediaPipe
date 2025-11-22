@@ -154,7 +154,7 @@ with HandLandmarker.create_from_options(options) as landmarker:
         # Adiciona instruções na tela
         cv2.putText(resultado, "C: Limpar | R/G/B: Cores | Q: Sair", 
                     (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 255, 255), 2)
-        
+        cv2.namedWindow('Lousa Virtual com Deteccao de Maos', cv2.WINDOW_NORMAL)
         cv2.imshow('Lousa Virtual com Deteccao de Maos', resultado)
         
         # Controles do teclado
